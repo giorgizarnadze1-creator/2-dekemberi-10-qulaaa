@@ -1,0 +1,1 @@
+make it fully functional and visually rich  You can hotlink images from the html

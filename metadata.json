@@ -1,0 +1,6 @@
+{
+  "name": "MatchMate — Find Your Next Sports Partner",
+  "description": "Connect with skill-matched local sports partners and book nearby courts across Tbilisi, Kutaisi, and Batumi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

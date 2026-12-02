@@ -1,0 +1,402 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MatchMate — Find Your Next Sports Partner</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="957c8492ac2d9df0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-accent': '#10B981',
+        'electric-accent': '#2563EB',
+        'star-gold': '#F59E0B',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00855D',
+        'light-on-primary-container': '#F5FFF7',
+        'light-primary-tint': '#E7F7F0',
+        'light-on-primary-tint': '#004D34',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-secondary-tint': '#EEF3FF',
+        'light-on-secondary-tint': '#003794',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#131B2E',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#131B2E',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#131B2E',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#68DBA9',
+        'dark-primary': '#68DBA9',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#25A475',
+        'dark-on-primary-container': '#002114',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#0B1326',
+        'dark-surface-dim': '#0B1326',
+        'dark-surface-bright': '#31394D',
+        'dark-surface-container-lowest': '#060E20',
+        'dark-surface-container-low': '#131B2E',
+        'dark-surface-container': '#171F33',
+        'dark-surface-container-high': '#222A3D',
+        'dark-surface-container-highest': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-surface-variant': '#3D4A42',
+        'dark-on-surface-variant': '#BCCAC0',
+        'dark-outline': '#87948B',
+        'dark-outline-variant': '#3D4A42',
+        'dark-inverse-surface': '#DAE2FD',
+        'dark-inverse-on-surface': '#283044',
+        'dark-inverse-primary': '#006C4A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-background">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sports_tennis</span>
+          </div>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface tracking-tight">MatchMate</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary navigation">
+          <a href="#who-are-we" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Who are we?</a>
+          <a href="#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">How does everything work?</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-tertiary -->
+          <a href="../registration/MatchMateRegistration.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Log In / Sign Up</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-lg pt-section pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary-tint text-light-on-primary-tint w-fit">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Skill-Matched Amateur Athletics</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Find Your Next Sports Partner
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Connect with local athletes who share your exact skill level—no lopsided matches, no empty courts. Pick your sport, city, and level to rally today.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="../registration/MatchMateRegistration.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change shadow-sm">
+                <span data-design-text-token="label-lg">FIND ME A PARTNER</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="../venue-feed/MatchMateVenueFeed.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Nearby Courts</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1_SvqctqTkTu7n-AJlgG9PdnD-FMXnlk4Y9z2fb5YBAUnQJDaMLyIh9Ey6yX3qBU_onsg7q4YbZw_OHxJtOKLbk8Q8rrmECyrCKrLrXdgFeHP6W6GEgttQDvfgO47NVDzeCB9NcCIn_mx_me5EZb530ruY-_theWTXTXI638v7x9GRkNmh6GUIlqVtQFvQC3gn4phxiZEOp8SkjUC7lPMlmLlT9M6WNZoe6l-NLWhtoGDAXX7p_BkjA" alt="Amateur athletes playing a sunlit padel match" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="ca96b678558ada8c===../../images/hero_padel_match.jpg">
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Quick-Filter Bar -->
+        <div class="mt-gutter-xl p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Choose your sport from the list</span>
+              <select class="w-full px-3 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-light-secondary-tint">
+                <option>Padel</option>
+                <option>Tennis</option>
+                <option>Badminton</option>
+                <option>Squash</option>
+                <option>Running</option>
+                <option>Cycling</option>
+                <option>Swimming</option>
+                <option>Working Out</option>
+                <option>Hiking</option>
+                <option>Climbing</option>
+                <option>Walking</option>
+                <option>Dancing</option>
+                <option>Golf</option>
+                <option>Sailing</option>
+                <option>Fishing</option>
+                <option>Skating</option>
+                <option>Inline Skating</option>
+                <option>Bridge</option>
+                <option>Skiing</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Choose your city</span>
+              <select class="w-full px-3 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-light-secondary-tint">
+                <option>Tbilisi</option>
+                <option>Kutaisi</option>
+                <option>Batumi</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Choose your court</span>
+              <select class="w-full px-3 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-light-secondary-tint">
+                <option>Vake Park Padel Club</option>
+                <option>Mziuri Tennis Courts</option>
+                <option>Saburtalo Multi-Sport</option>
+                <option>Batumi Boulevard Courts</option>
+                <option>Kutaisi Central Arena</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Choose your skill level</span>
+              <select class="w-full px-3 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-light-secondary-tint">
+                <option>Beginner</option>
+                <option selected>Intermediate</option>
+                <option>Professional</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">What are you looking for?</span>
+              <select class="w-full px-3 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-light-secondary-tint">
+                <option>1v1 Competitive Match</option>
+                <option>Doubles Partner</option>
+                <option>Casual Rally</option>
+                <option>Training &amp; Drills</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Who are we? 3-column section -->
+      <section id="who-are-we" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="mb-gutter-xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-gutter-xs">Who are we?</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+              Built by amateur athletes in Georgia who got tired of canceling matches because nobody had the right partner nearby.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">equalizer</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">True Skill Parity</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Every athlete sets an honest Beginner, Intermediate, or Professional tier so matches feel balanced from the first serve.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-tint text-light-on-secondary-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Local Court Network</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Browse live court availability, hourly rental prices in GEL, and distance from your neighborhood across Tbilisi, Kutaisi, and Batumi.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">19 Active Sports</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                From Padel and Tennis to Climbing, Swimming, and Cycling—find dedicated partners for solo training or team sessions.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How does everything work? 3-column section -->
+      <section id="how-it-works" class="py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="mb-gutter-xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-gutter-xs">How does everything work?</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+              Go from solo warm-up to a scheduled match in three straightforward steps.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-tint text-light-on-secondary-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Set Sport &amp; Skill</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Choose your primary sport, your city, and your current skill tier so we only surface compatible athletes.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_search</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Pick Nearby Players</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                See active partners within your chosen kilometer radius and compare open courts right next to them.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-tint text-light-on-secondary-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_available</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Confirm &amp; Play</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Lock in a time slot, split the court rental fairly, and meet on court ready for a great session.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">MatchMate — Sports Partner &amp; Court Finder</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#who-are-we" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Who are we?</a>
+          <a href="#how-it-works" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">How does everything work?</a>
+          <a href="../registration/MatchMateRegistration.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Sign Up</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

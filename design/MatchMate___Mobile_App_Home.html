@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MatchMate — Mobile App Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="957c8492ac2d9df0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-accent': '#10B981',
+        'electric-accent': '#2563EB',
+        'star-gold': '#F59E0B',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00855D',
+        'light-on-primary-container': '#F5FFF7',
+        'light-primary-tint': '#E7F7F0',
+        'light-on-primary-tint': '#004D34',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-secondary-tint': '#EEF3FF',
+        'light-on-secondary-tint': '#003794',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#131B2E',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#131B2E',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#131B2E',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#68DBA9',
+        'dark-primary': '#68DBA9',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#25A475',
+        'dark-on-primary-container': '#002114',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#0B1326',
+        'dark-surface-dim': '#0B1326',
+        'dark-surface-bright': '#31394D',
+        'dark-surface-container-lowest': '#060E20',
+        'dark-surface-container-low': '#131B2E',
+        'dark-surface-container': '#171F33',
+        'dark-surface-container-high': '#222A3D',
+        'dark-surface-container-highest': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-surface-variant': '#3D4A42',
+        'dark-on-surface-variant': '#BCCAC0',
+        'dark-outline': '#87948B',
+        'dark-outline-variant': '#3D4A42',
+        'dark-inverse-surface': '#DAE2FD',
+        'dark-inverse-on-surface': '#283044',
+        'dark-inverse-primary': '#006C4A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-background max-w-md mx-auto relative">
+
+    <!-- Top Header with Search Icon (Q) & Title -->
+    <header class="px-gutter-md pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">MatchMate</span>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search sports partners" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </button>
+      </div>
+
+      <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">
+        Find your next sports partner here!
+      </h1>
+    </header>
+
+    <!-- Main Interactive Pill Selectors -->
+    <main class="flex-1 px-gutter-md pb-24 flex flex-col gap-gutter-lg">
+
+      <!-- Choose your city -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Choose your city</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm" data-group="city">
+          <button type="button" onclick="selectGroupPill(this, &#39;city&#39;)" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="pill-city px-3 py-2.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md text-center cursor-pointer">
+            <span data-design-text-token="label-md">Tbilisi</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;city&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-city px-3 py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md text-center cursor-pointer">
+            <span data-design-text-token="label-md">Kutaisi</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;city&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-city px-3 py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md text-center cursor-pointer">
+            <span data-design-text-token="label-md">Batumi</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Choose your sport -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Choose your sport</h2>
+        <div class="flex flex-wrap gap-gutter-sm" data-group="sport">
+          <button type="button" onclick="selectGroupPill(this, &#39;sport&#39;)" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="pill-sport px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Padel</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;sport&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-sport px-gutter-md py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Tennis</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;sport&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-sport px-gutter-md py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Pickleball</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;sport&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-sport px-gutter-md py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Table Tennis</span>
+          </button>
+          <button type="button" onclick="document.getElementById(&#39;other-sports-modal&#39;).classList.remove(&#39;hidden&#39;)" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-gutter-md py-2.5 rounded-full bg-light-secondary-tint text-light-on-secondary-tint font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Other</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Your skill -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Your skill</h2>
+        <div class="flex flex-wrap gap-gutter-sm" data-group="skill">
+          <button type="button" onclick="selectGroupPill(this, &#39;skill&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-skill px-gutter-md py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Beginner</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;skill&#39;)" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="pill-skill px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Intermediate</span>
+          </button>
+          <button type="button" onclick="selectGroupPill(this, &#39;skill&#39;)" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="pill-skill px-gutter-md py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md cursor-pointer">
+            <span data-design-text-token="label-md">Professional</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Full-width FIND OUT CTA Button -->
+      <div class="pt-gutter-sm">
+        <!-- COMPONENT: button-primary -->
+        <a href="../venue-feed/MatchMateVenueFeed.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change shadow-sm">
+          <span data-design-text-token="label-lg">FIND OUT</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </main>
+
+    <!-- Full 19-Sport Category Modal (opened by "Other") -->
+    <div id="other-sports-modal" class="hidden fixed inset-0 z-50 bg-light-surface-container-highest/70 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface rounded-t-xl border-t border-light-outline-variant p-gutter-lg max-h-[75vh] flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">All 19 Sports</h3>
+          <button type="button" aria-label="Close sports list" onclick="document.getElementById(&#39;other-sports-modal&#39;).classList.add(&#39;hidden&#39;)" class="p-1 rounded-full text-light-on-surface-variant hover:bg-light-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="flex flex-wrap gap-gutter-sm overflow-y-auto pb-gutter-md">
+          <button type="button" onclick="pickOtherSport(&#39;Dancing&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Dancing</button>
+          <button type="button" onclick="pickOtherSport(&#39;Golf&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Golf</button>
+          <button type="button" onclick="pickOtherSport(&#39;Running&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Running</button>
+          <button type="button" onclick="pickOtherSport(&#39;Walking&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Walking</button>
+          <button type="button" onclick="pickOtherSport(&#39;Cycling&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Cycling</button>
+          <button type="button" onclick="pickOtherSport(&#39;Working Out&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Working Out</button>
+          <button type="button" onclick="pickOtherSport(&#39;Tennis&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Tennis</button>
+          <button type="button" onclick="pickOtherSport(&#39;Padel&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Padel</button>
+          <button type="button" onclick="pickOtherSport(&#39;Hiking&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Hiking</button>
+          <button type="button" onclick="pickOtherSport(&#39;Climbing&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Climbing</button>
+          <button type="button" onclick="pickOtherSport(&#39;Sailing&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Sailing</button>
+          <button type="button" onclick="pickOtherSport(&#39;Fishing&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Fishing</button>
+          <button type="button" onclick="pickOtherSport(&#39;Squash&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Squash</button>
+          <button type="button" onclick="pickOtherSport(&#39;Swimming&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Swimming</button>
+          <button type="button" onclick="pickOtherSport(&#39;Skating&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Skating</button>
+          <button type="button" onclick="pickOtherSport(&#39;Inline Skating&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Inline Skating</button>
+          <button type="button" onclick="pickOtherSport(&#39;Bridge&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Bridge</button>
+          <button type="button" onclick="pickOtherSport(&#39;Badminton&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Badminton</button>
+          <button type="button" onclick="pickOtherSport(&#39;Skiing&#39;)" class="px-3 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface cursor-pointer">Skiing</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fixed Bottom Navigation Bar -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 max-w-md mx-auto bg-light-surface border-t border-light-outline-variant px-gutter-lg py-2 grid grid-cols-3" aria-label="Bottom navigation">
+      <a href="#join" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">group_add</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Join</span>
+      </a>
+      <a href="#partner" class="flex flex-col items-center gap-0.5 py-1 text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">sports_tennis</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Partner</span>
+      </a>
+      <a href="../registration/MatchMateRegistration.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    function selectGroupPill(btn, group) {
+      document.querySelectorAll('.pill-' + group).forEach((el) => {
+        el.setAttribute('aria-pressed', 'false');
+        el.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+        el.classList.add('bg-light-surface', 'text-light-on-surface', 'border-light-outline-variant');
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.classList.remove('bg-light-surface', 'text-light-on-surface', 'border-light-outline-variant');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+    }
+    function pickOtherSport(name) {
+      document.getElementById('other-sports-modal').classList.add('hidden');
+      const otherBtn = document.querySelector('[data-component-id="chip-action"] span');
+      if (otherBtn) otherBtn.textContent = name;
+    }
+  </script>
+
+
+</body></html>
